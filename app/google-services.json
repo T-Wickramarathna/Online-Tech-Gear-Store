@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "978278620774",
+    "project_id": "technest-11e46",
+    "storage_bucket": "technest-11e46.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:978278620774:android:254ff1a738a673664417a7",
+        "android_client_info": {
+          "package_name": "lk.javainstitute.technest"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBCgclmkbfbRzPkEyLmNr1GPK6-Z9lKo-4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:978278620774:android:82a648d42fcbd5e84417a7",
+        "android_client_info": {
+          "package_name": "lk.javainstitute.technestadmin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBCgclmkbfbRzPkEyLmNr1GPK6-Z9lKo-4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

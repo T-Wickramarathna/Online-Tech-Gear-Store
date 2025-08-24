@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="40dp"
+    android:background="@drawable/signin_username_background"
+    android:fontFamily="@font/montserrat_medium"
+    android:padding="10dp"
+    android:textAlignment="textStart"
+    android:textColor="@color/black"
+    android:textSize="14sp">
+
+</TextView>

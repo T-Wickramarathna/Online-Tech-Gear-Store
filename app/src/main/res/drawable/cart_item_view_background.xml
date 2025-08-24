@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item>
+        <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+            <!-- Background Shape -->
+            <item>
+                <shape android:shape="rectangle">
+                    <solid android:color="#e6e6e7"/>  <!-- Background Color -->
+                </shape>
+            </item>
+
+            <!-- Bottom Stroke -->
+            <item android:bottom="4dp">  <!-- Adjust thickness -->
+                <shape android:shape="rectangle">
+                    <solid android:color="#FFFFFF"/>  <!-- Bottom Stroke Color -->
+                </shape>
+            </item>
+
+        </layer-list>
+
+    </item>
+
+</selector>
